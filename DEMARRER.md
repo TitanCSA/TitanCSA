@@ -14,6 +14,7 @@ Des outils Windows pour automatiser un navigateur, travailler avec des entrées 
 | Ce que tu veux faire | Guide de premier essai |
 | --- | --- |
 | Lire ou modifier les actions d’un clavier, d’une souris et d’une manette | [Interceptor](https://titancsa.github.io/fr/essayer-interceptor/) |
+| Intercepter les entrées clavier et souris au niveau de la lecture Windows | [Interceptor Keyboard Mouse READ](https://titancsa.github.io/fr/essayer-interceptor-read/) |
 | Distinguer plusieurs claviers ou souris | [Interceptor Keyboard & Mouse](https://titancsa.github.io/fr/tester-deux-claviers-windows/) |
 | Lire ou modifier les boutons et sticks d’une manette compatible | [Interceptor Gamepad & Controller](https://titancsa.github.io/fr/remapper-manette-windows/) |
 | Créer une souris, un clavier ou une manette virtuelle | [Vdevice](https://titancsa.github.io/fr/souris-usb-virtuelle-vdevice/) |

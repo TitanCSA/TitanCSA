@@ -35,6 +35,7 @@ Choisis la famille de périphériques avant de choisir un pilote. Les éditions 
 | --- | --- | --- |
 | [Interception-V2](https://github.com/TitanCSA/Interception-V2#readme) | Conserver une intégration utilisant l’API C historique Interception. | Compatibilité héritée ; utiliser le pilote et les fichiers de cette édition. |
 | [Interceptor](https://github.com/TitanCSA/Interceptor#readme) | Lire ou remapper clavier, souris et manette dans une même intégration. | Édition combinée ; profils et matériels compatibles explicités dans le dépôt. |
+| [Interceptor-Keyboard-Mouse-READ](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ#readme) | Lire ou remapper les entrées clavier et souris au niveau de la pile de lecture Windows. | Installe la démo signée puis essaie le visualiseur et le SDK C++17 de cette édition. |
 | [Interceptor-Keyboard-Mouse](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse#readme) | Travailler sur un clavier ou une souris sélectionnés. | Filtrage d’entrées physiques ; accès au pilote et sélection explicite nécessaires. |
 | [Interceptor-Gamepad-Controller](https://github.com/TitanCSA/Interceptor-Gamepad-Controller#readme) | Observer et transformer les rapports d’une manette compatible. | HID, XInput/XUSB et GIP selon le matériel et les profils documentés. |
 | [Windows-Input-Filter](https://github.com/titanfyre/Windows-Input-Filter#readme) | Intégrer l’édition Windows regroupant les familles d’entrée. | Consulter les exemples de cette édition ; ne pas mélanger les paquets de pilotes. |

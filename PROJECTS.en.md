@@ -35,6 +35,7 @@ Choose the device family before choosing a driver. Combined and specialised edit
 | --- | --- | --- |
 | [Interception-V2](https://github.com/TitanCSA/Interception-V2#readme) | Keep an integration using the historical Interception C API. | Use this edition's matching driver and SDK files for the legacy API. |
 | [Interceptor](https://github.com/TitanCSA/Interceptor#readme) | Read or remap keyboard, mouse and gamepad input in one integration. | Combined edition; supported hardware and device profiles are documented in its repository. |
+| [Interceptor-Keyboard-Mouse-READ](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ#readme) | Capture or remap keyboard and mouse input through the Windows class-read path. | Install the signed demo and use the matching viewer or C++17 SDK. |
 | [Interceptor-Keyboard-Mouse](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse#readme) | Work with a selected physical keyboard or mouse. | Requires driver access and explicit device selection. |
 | [Interceptor-Gamepad-Controller](https://github.com/TitanCSA/Interceptor-Gamepad-Controller#readme) | Observe and transform reports from a supported physical gamepad. | HID, XInput/XUSB and GIP coverage depends on the documented hardware and profiles. |
 | [Windows-Input-Filter](https://github.com/titanfyre/Windows-Input-Filter#readme) | Integrate the Windows edition covering several input families. | Follow this edition's examples and use its matching driver package. |
